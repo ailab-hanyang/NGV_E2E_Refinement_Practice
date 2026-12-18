@@ -110,3 +110,8 @@ nuPlan 에서 시나리오가 만들어지고 자차가 움직이는 과정을 �
 
 PLUTO 와 Diffusion Planner 를 Open-loop 와 Closed-loop 로 평가하고, Closed-loop 지표를 빈칸으로 구현해 모델이
 어디서 실패하는지 확인합니다. GPU 를 씁니다.
+
+### 실습 4 · [데이터 클리닝](practice/practice4_data_cleaning.ipynb)
+
+학습 라벨의 과속, 승차감, 신호 인과성 문제를 찾아 SpeedMPC와 SmoothingMPC로 보정하고,
+보정 전후의 위반 비율을 비교합니다.
